@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "Manrope", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Main display font */
+.font-display {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Mono font */
+.font-mono-custom {
+  font-family: "DM Mono", monospace;
+}
+
+/* First name font */
+.font-firstname {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+/* Last name font */
+.font-lastname {
+  font-family: "DM Serif Display", serif;
+  font-style: italic;
+}
+
+/* Gradient text */
+.hero-gradient-text {
+  background: linear-gradient(
+    90deg,
+    #818cf8 0%,
+    #a855f7 45%,
+    #22d3ee 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Better text rendering */
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+/* Selection color */
+::selection {
+  background: rgba(129, 140, 248, 0.35);
+  color: white;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060816;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#6366f1, #22d3ee);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #818cf8;
+}
+
+/* ================= CERTIFICATE MARQUEE ================= */
+
+.certificate-marquee {
+  animation: certificateMarquee 42s linear infinite;
+}
+
+.certificate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes certificateMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 640px) {
+  .certificate-marquee {
+    animation-duration: 32s;
+  }
+}
