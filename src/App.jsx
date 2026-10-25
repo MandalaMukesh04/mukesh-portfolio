@@ -59,6 +59,7 @@ import tataCertificate from "./assets/certificates/tata-data-visualization.png";
 import promptCertificate from "./assets/certificates/great-learning-prompt-engineering.png";
 import sqlCertificate from "./assets/certificates/SQL.png";
 import projectManagementCertificate from "./assets/certificates/accenture-project-management.png";
+import introVideo from "./assets/Intro_video.mp4";
 
 
 function App() {
@@ -832,6 +833,76 @@ function App() {
           </motion.div>
         </div>
       </main>
+
+            {/* ================= INTRO VIDEO SECTION ================= */}
+
+      <section
+        id="intro-video"
+        className={`relative mx-auto max-w-7xl px-5 py-16 sm:px-8 sm:py-20 lg:px-6 ${
+          darkMode ? "text-white" : "text-slate-900"
+        }`}
+      >
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7 }}
+          className="mx-auto max-w-4xl"
+        >
+          {/* Video Heading */}
+
+          <div className="mb-8 text-center">
+            <p className="mb-4 font-mono-custom text-xs uppercase tracking-[0.25em] text-indigo-400">
+              Get To Know Me
+            </p>
+
+            <h2 className="font-display text-3xl font-bold tracking-tight sm:text-5xl">
+              My Introduction<span className="hero-gradient-text">.</span>
+            </h2>
+
+            <p
+              className={`mx-auto mt-4 max-w-2xl text-base leading-7 ${
+                darkMode ? "text-slate-400" : "text-slate-600"
+              }`}
+            >
+              Get to know me, my journey, my skills, and my passion for
+              technology.
+            </p>
+          </div>
+
+          {/* Video Player */}
+
+          <div
+            className={`overflow-hidden rounded-3xl border shadow-2xl ${
+              darkMode
+                ? "border-white/10 bg-white/[0.03] shadow-indigo-500/10"
+                : "border-slate-200 bg-white shadow-slate-300/40"
+            }`}
+          >
+            <video
+              controls
+              playsInline
+              preload="metadata"
+              className="block aspect-video w-full bg-black object-contain"
+              aria-label="Mukesh Mandala introduction video"
+            >
+              <source src={introVideo} type="video/mp4" />
+
+              Your browser does not support HTML video playback.
+            </video>
+          </div>
+
+          <p
+            className={`mt-4 text-center text-sm ${
+              darkMode ? "text-slate-500" : "text-slate-500"
+            }`}
+          >
+            ▶ Click the play button to watch my introduction.
+          </p>
+        </motion.div>
+      </section>
+
+      {/* ================= END INTRO VIDEO SECTION ================= */}
 
       {/* ================= ABOUT SECTION ================= */}
 
